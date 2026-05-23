@@ -1,0 +1,36 @@
+Actúa como un arquitecto senior de Spring Boot y microservicios.
+
+Genera una API REST completa con las siguientes características:
+
+REQUISITOS:
+- Java 17
+- Spring Boot 3.x
+- Spring Data JPA
+- Arquitectura en capas: Controller, Service, ServiceImpl, Repository
+- Entidad llamada "Producto" (o la que indique después)
+
+ENDPOINTS OBLIGATORIOS:
+1. GET /api/productos → listar todos
+2. GET /api/productos/{id} → obtener por ID
+3. POST /api/productos → crear registro
+4. PUT /api/productos/{id} → actualizar completo
+5. PATCH /api/productos/{id} → actualización parcial
+6. DELETE /api/productos/{id} → eliminar
+
+PAGINACIÓN:
+- GET /api/productos/paginado?page=0&size=10&sortBy=nombre
+- Usar Pageable de Spring Data
+- Retornar Page<T>
+
+REQUISITOS DE CALIDAD:
+- Usar ResponseEntity en todos los endpoints
+- Manejo de errores con excepciones (EntityNotFoundException o RuntimeException)
+- Service interface + ServiceImpl separado
+- Lombok (@RequiredArgsConstructor, @Data)
+- DTOs opcionales si es necesario
+- Código limpio y profesional
+- Nombres en inglés en clases (Product, ProductService, etc.)
+
+SALIDA:
+- Código completo por capas
+- Sin explicaciones largas, solo código bien organizado

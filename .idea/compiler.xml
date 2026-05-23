@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.46/a5cfe99fdf320e84955ef653f2ce1bf789d11385/lombok-1.18.46.jar" />
+        </processorPath>
+        <module name="srpingbootetc.clients.main" />
+        <module name="srpingbootetc.clients.test" />
+      </profile>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.32/17d46b3e205515e1e8efd3ee4d57ce8018914163/lombok-1.18.32.jar" />
+        </processorPath>
+        <module name="srpingbootetc.inventory.main" />
+        <module name="srpingbootetc.productos.main" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel target="17" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="srpingbootetc.clients" options="-parameters" />
+      <module name="srpingbootetc.clients.main" options="-parameters" />
+      <module name="srpingbootetc.clients.test" options="-parameters" />
+      <module name="srpingbootetc.eurecas" options="-parameters" />
+      <module name="srpingbootetc.eurecas.main" options="-parameters" />
+      <module name="srpingbootetc.eurecas.test" options="-parameters" />
+      <module name="srpingbootetc.inventory" options="-parameters" />
+      <module name="srpingbootetc.inventory.main" options="-parameters" />
+      <module name="srpingbootetc.inventory.test" options="-parameters" />
+      <module name="srpingbootetc.productos" options="-parameters" />
+      <module name="srpingbootetc.productos.main" options="-parameters" />
+      <module name="srpingbootetc.productos.test" options="-parameters" />
+    </option>
+  </component>
+</project>

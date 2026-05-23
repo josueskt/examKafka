@@ -1,0 +1,83 @@
+RUTAS Y PUERTOS
+
+Gateway (http://localhost:8760)
+- /api/pedidos/** -> productos
+- /api/productos/** -> inventory
+- /api/clientes/** -> clients
+
+Productos service (http://localhost:8762)
+- GET /api/pedidos
+	Payload: none
+- GET /api/pedidos/{id}
+	Payload: none
+- POST /api/pedidos
+	Payload:
+	{
+		"clienteId": 1,
+		"productoId": 2,
+		"cantidad": 3
+	}
+	Respuesta 201:
+	{
+		"mensaje": "Pedido recibido correctamente",
+		"pedido": {
+			"id": 10,
+			"clienteId": 1,
+			"productoId": 2,
+			"cantidad": 3
+		}
+	}
+
+Inventory service (http://localhost:8764)
+- GET /api/productos
+	Payload: none
+- GET /api/productos/{id}
+	Payload: none
+- POST /api/productos
+	Payload:
+	{
+		"nombre": "Mouse",
+		"precio": 25.5,
+		"stock": 100
+	}
+- PUT /api/productos/{id}
+	Payload:
+	{
+		"nombre": "Mouse",
+		"precio": 25.5,
+		"stock": 100
+	}
+- PATCH /api/productos/{id}
+	Payload (parcial):
+	{
+		"stock": 80
+	}
+- DELETE /api/productos/{id}
+	Payload: none
+- POST /api/productos/{id}/reservar
+	Payload:
+	{
+		"cantidad": 3
+	}
+- GET /api/productos/paginado?page=0&size=10&sortBy=id
+	Payload: none
+
+Clients service (http://localhost:8763)
+- GET /api/clientes
+	Payload: none
+- GET /api/clientes/{id}
+	Payload: none
+- POST /api/clientes
+	Payload:
+	{
+		"nombre": "Juan",
+		"email": "juan@example.com"
+	}
+- PUT /api/clientes/{id}
+	Payload:
+	{
+		"nombre": "Juan",
+		"email": "juan@example.com"
+	}
+- DELETE /api/clientes/{id}
+	Payload: none
